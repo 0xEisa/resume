@@ -52,6 +52,6 @@ Create an annotated tag on the intended commit and push that specific tag to pub
 
 ## Contact
 
-- [LinkedIn](https://www.linkedin.com/in/abdalrhman-amr-55842b334/)
+- [LinkedIn](https://www.linkedin.com/in/abdalrahman-amr-eisa/)
 - [GitHub](https://github.com/0xEisa)
 - [Email](mailto:abdalrahman.amr.dev@gmail.com)
