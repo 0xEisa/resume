@@ -4,7 +4,7 @@ Backend Software Engineer building production systems with Node.js, NestJS, Type
 
 This repository maintains my resume in LaTeX, with automated PDF builds and versioned releases.
 
-**[Download the latest resume (PDF)](https://github.com/Abdalrahman-Amr-Dev/resume/releases/latest/download/resume.pdf)** · [View source](resume.tex) · [Release history](https://github.com/Abdalrahman-Amr-Dev/resume/releases)
+**[Download the latest resume (PDF)](https://github.com/0xEisa/resume/releases/latest/download/resume.pdf)** · [View source](resume.tex) · [Release history](https://github.com/0xEisa/resume/releases)
 
 ## Document
 
@@ -53,5 +53,5 @@ Create an annotated tag on the intended commit and push that specific tag to pub
 ## Contact
 
 - [LinkedIn](https://www.linkedin.com/in/abdalrhman-amr-55842b334/)
-- [GitHub](https://github.com/Abdalrahman-Amr-Dev)
+- [GitHub](https://github.com/0xEisa)
 - [Email](mailto:abdalrahman.amr.dev@gmail.com)
